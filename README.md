@@ -1,16 +1,16 @@
+Amaravadi Narendar Reddy - Game Developer
+
+
+    
+    Amaravadi Narendar Reddy
+    Hi, I am a first-year B.Tech student and an indie game developer.
+    
+    My Games
+    Check out my latest game on the Google Play Store!
+    
+    Download My Game
+
+    My Projects
+    I program in C, C++, Python, and HTML. You can view my code on GitHub.
 ## Hi there 👋
 
-<!--
-**narendarreddyamaravadi/Narendarreddyamaravadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
